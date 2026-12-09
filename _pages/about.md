@@ -1,6 +1,6 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
 # subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
 
@@ -10,7 +10,8 @@ profile:
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>Email: yasha.saxena@duke.edu</p>
-    <p>Duke University, Wilkinson Rm 330</p>
+    <p>Duke University</p>
+    <p>Wilkinson Rm. 330</p>
     <p>534 Research Drive</p>
     <p>Durham, NC 27705</p>
 
