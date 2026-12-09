@@ -1,22 +1,25 @@
 ---
 layout: page
 permalink: /teaching/
-title: teaching
+title: Teaching Statement
 description: Teaching statement, courses
 nav: true
-nav_order: 2
+nav_order: 4
+toc: true
+toc_sticky: true
 calendar: true
 ---
 
 
 
-## Context Statement
-I am a fifth-year PhD candidate in Biomedical Engineering at Duke University, where my research examines how microarchitectural variation in tissue-engineering materials influences cell behavior. This work has provided interdisciplinary training in materials science, computational biology, computer vision, microfluidics, mammalian cell culture, and fluid-dynamics simulation. In addition to my PhD, I hold an MS in Mechanical Engineering and Materials Science.
-I have served as a teaching assistant for BME 244L: Quantitative Physiology and Biostatistics, BME 590L: Machine Learning in Pharmacology, and BME 254L: Medtech Prototyping Skills. Through these roles, I have mentored undergraduate and graduate students in computational coursework, engineering design, and life-science laboratory methods. Drawing on this interdisciplinary background, I am particularly interested in teaching courses focused on computational analysis of biological systems and engineering design. In these courses, I hope to help students integrate concepts from multiple fields to develop products and systems that address clearly defined clinical and user needs.
+## Context 
+I am a fifth-year PhD candidate in Biomedical Engineering at Duke University, where my research examines how structural variation in tissue-engineering materials influences cell behavior. This work has provided interdisciplinary training in polymer materials science, computational biology, computer vision, microfluidics, mammalian cell culture, and fluid-dynamics. In addition to my PhD, I will earn a concurrent MS in Mechanical Engineering and Materials Science.
+
+I have served as a teaching assistant for BME 244L: Quantitative Physiology and Biostatistics, BME 590L: Machine Learning in Pharmacology, and BME 254L: Medtech Prototyping Skills. I have also mentored undergraduate and MS students in my lab with independent study projects. Through these roles, I have guided students in computational coursework, engineering design, and life-science laboratory methods. Drawing on this interdisciplinary background, I am particularly interested in teaching courses focused on computational analysis of biological systems and medical device design. In these courses, I hope to help students integrate concepts from multiple fields to develop products and systems that address clearly defined clinical and user needs.
 
 ## A1. Designing and Planning Learning Activities
 
-I had the opportunity to design and plan learning activities for BME 702S: BME Teaching Seminar, a course designed to prepare new Biomedical Engineering teaching assistants for their first teaching roles. As one of two teaching assistants, I helped coordinate the major components of the course, including developing the syllabus, preparing and delivering lectures, scheduling guest speakers, and designing assignments.
+I had the opportunity to design and plan learning activities for BME 728S: BME Teaching Seminar, a course designed to prepare new Biomedical Engineering teaching assistants for their first teaching roles. As one of two teaching assistants, I helped coordinate the major components of the course, including developing the syllabus, preparing and delivering lectures, scheduling guest speakers, and designing assignments.
 
 In planning the course, I drew on my own experiences as a first-time teaching assistant to anticipate the questions, concerns, and challenges that new TAs might encounter. I also consulted online resources about common challenges faced by first-time teaching assistants to supplement my personal experience and broaden my understanding of their potential needs (V3). My co-TA and I then brainstormed an appropriate sequence of topics and learning activities for the ten class meetings. This process led us to develop guest lectures focused on practical teaching challenges, as well as Socratic-seminar-style discussions that encouraged participants to reflect on and engage critically with their own teaching experiences (V5).
 
