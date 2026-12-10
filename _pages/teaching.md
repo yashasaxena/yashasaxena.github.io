@@ -89,10 +89,42 @@ At any institution where I teach, I also hope to continue engaging with medical-
 
 <h2 id="syllabi">Syllabi</h2>
 
+<p>
+  I have included links to syllabi from some of the courses I have taught or TA'ed. 
+</p>
+
+<p>
+  <b>Courses I Taught: </b>
+</p>
+
+<p>
+  <a href="{{ '/assets/pdf/BME-590L-02LSPECIALTOPICSWITHLAB.BME-590L-02L._YashaSaxena.pdf' | relative_url }}">
+    BME 728S - BME Teaching Seminar I
+  </a>
+</p>
+
+<p>
+  <a href="{{ '/assets/pdf/BME728S_syllabus_Spring2025.pdf' | relative_url }}">
+    BME 728S - BME Teaching Seminar I
+  </a>
+</p>
+
+
+<p>
+  <a href="{{ '/assets/pdf/BME729S__syllabus_Spring2025.pdf' | relative_url }}">
+    BME 729S - BME Teaching Seminar II
+  </a>
+</p>
+
+<p>
+  <b>Courses I TA'ed: </b>
+</p>
+
+
 <h2 id="evaluations">Student Evaluations</h2>
 
 <p>
-  I have included selected student evaluations as evidence of my teaching effectiveness.
+  I have included selected student evaluations as evidence of my teaching effectiveness in the PDF accessible from the link below. 
 </p>
 
 <p>
