@@ -103,7 +103,6 @@ At any institution where I teach, I also hope to continue engaging with medical-
   </a>
 </p>
 
-
 <p>
   <a href="{{ '/assets/pdf/BME729S__syllabus_Spring2025.pdf' | relative_url }}">
     BME 729S - BME Teaching Seminar II
@@ -112,6 +111,15 @@ At any institution where I teach, I also hope to continue engaging with medical-
 
 <p>
   <b>TA'ed Courses: </b>
+</p>
+
+<p>
+  <a
+    href="https://mlp6.github.io/MedTech-Prototyping-Skills/course-syllabus.html"
+    target="_blank"
+    rel="noopener noreferrer">
+    BME 254L - MedTech Prototyping Skills
+  </a>
 </p>
 
 
