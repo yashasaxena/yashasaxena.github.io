@@ -19,6 +19,8 @@ calendar: true
     <li><a href="#a5">A5. Engaging in Professional Development</a></li>
     <li><a href="#integrate-reflect">Integrate &amp; Reflect</a></li>
     <li><a href="#looking-ahead">Looking Ahead</a></li>
+    <li><a href="#syllabi">Syllabi</a></li>
+    <li><a href="#evaluations">Student Evaluations</a></li>
   </ul>
 </nav>
 
@@ -84,8 +86,17 @@ As a PhD candidate in Biomedical Engineering, I have taught and mentored undergr
 Looking ahead, I hope to teach project-based engineering courses that connect students with clinicians, patients, and community partners to identify meaningful, locally relevant problems. Rather than beginning with a predetermined device or technology, students would engage directly with stakeholders to understand their needs, constraints, and lived experiences. They would then translate these insights into design requirements and develop solutions that are technically feasible, clinically appropriate, and responsive to the communities they serve.
 Drawing on my background in biomedical research, medical-device development, and engineering design, I would guide students through the full design process—from problem definition and literature review to prototyping, testing, and communicating their results. I would emphasize iterative design, interdisciplinary collaboration, and feedback from end users and clinical experts. This approach would help students integrate engineering, biological, and human-centered perspectives while developing the problem-solving, communication, and teamwork skills needed for professional practice. 
 At any institution where I teach, I also hope to continue engaging with medical-device and education research so that my teaching remains informed by emerging developments in biomedical engineering and evidence-based pedagogy.
-<!-- Add your experience with Teaching Triangles, the Certificate for College Teaching, or other professional-development activities here. -->
 
-<!-- {% include calendar.liquid calendar_id='test@gmail.com' timezone='Asia/Shanghai' %}
+<h2 id="syllabi">Syllabi</h2>
 
-{% include courses.liquid %} -->
+<h2 id="evaluations">Student Evaluations</h2>
+
+<p>
+  I have included selected student evaluations as evidence of my teaching effectiveness.
+</p>
+
+<p>
+  <a href="{{ '/assets/pdf/BME-590L-02LSPECIALTOPICSWITHLAB.BME-590L-02L._YashaSaxena.pdf' | relative_url }}">
+    View student evaluations (PDF)
+  </a>
+</p>
