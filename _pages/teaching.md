@@ -94,13 +94,7 @@ At any institution where I teach, I also hope to continue engaging with medical-
 </p>
 
 <p>
-  <b>Courses I Taught: </b>
-</p>
-
-<p>
-  <a href="{{ '/assets/pdf/BME-590L-02LSPECIALTOPICSWITHLAB.BME-590L-02L._YashaSaxena.pdf' | relative_url }}">
-    BME 728S - BME Teaching Seminar I
-  </a>
+  <b>Taught Courses: </b>
 </p>
 
 <p>
@@ -117,7 +111,7 @@ At any institution where I teach, I also hope to continue engaging with medical-
 </p>
 
 <p>
-  <b>Courses I TA'ed: </b>
+  <b>TA'ed Courses: </b>
 </p>
 
 
