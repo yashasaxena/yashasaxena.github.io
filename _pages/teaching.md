@@ -122,6 +122,18 @@ At any institution where I teach, I also hope to continue engaging with medical-
   </a>
 </p>
 
+<p>
+  <a href="{{ '/assets/pdf/BME590L_syllabus_2023.pdf' | relative_url }}">
+    BME 590L - Machine Learning in Pharmacology
+  </a>
+</p>
+
+<p>
+  <a href="{{ '/assets/pdf/BME 244L Syllabus.pdf' | relative_url }}">
+    BME 244L -  Quantitative Physiology with Biostatistical Applications
+  </a>
+</p>
+
 
 <h2 id="evaluations">Student Evaluations</h2>
 
