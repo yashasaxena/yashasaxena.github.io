@@ -114,10 +114,7 @@ At any institution where I teach, I also hope to continue engaging with medical-
 </p>
 
 <p>
-  <a
-    href="https://mlp6.github.io/MedTech-Prototyping-Skills/course-syllabus.html"
-    target="_blank"
-    rel="noopener noreferrer">
+  <a href="{{ '/assets/pdf/BME254L_course-syllabus.pdf' | relative_url }}">
     BME 254L - MedTech Prototyping Skills
   </a>
 </p>
